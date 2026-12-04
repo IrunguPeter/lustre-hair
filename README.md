@@ -28,7 +28,7 @@ It's a static site — deploy anywhere:
 
 ## Customising for your friend
 Edit these in `index.html` / `script.js`:
-- Phone/WhatsApp number: `254700000000` (update `WHATSAPP_NUMBER` in `script.js` and all `wa.me` links)
+- Phone/WhatsApp number: `254706184903` (update `WHATSAPP_NUMBER` in `script.js` and all `wa.me` links)
 - Location: `Rongai, Nairobi` (update address, map link, footer)
 - Services & portfolio items: `services` and `galleryItems` arrays in `script.js`
 - Colours: `:root` variables in `styles/style.css`
