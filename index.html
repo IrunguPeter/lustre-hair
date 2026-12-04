@@ -1,244 +1,903 @@
 <!DOCTYPE html>
-
-<html lang="en"><head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Lustre Hair — Rongai, Nairobi | Hair Stylist</title>
-<meta name="description" content="Lustre Hair is a hair salon in Rongai, Nairobi. Braids, colour, blow-outs, keratin, bridal hair and kids cuts. Book via WhatsApp."/>
-<link rel="icon" href="assets/favicon.svg"/>
-<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
-<link href="https://fonts.googleapis.com" rel="preconnect"/>
-<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,700;0,900;1,700&amp;display=swap" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
-<script id="tailwind-config">
-        tailwind.config = {
-          darkMode: "class",
-          theme: {
-            extend: {
-              "colors": {
-                "background": "#fbfaf7",
-                "surface": "#fbfaf7",
-                "surface-container": "#f3eee8",
-                "surface-container-high": "#e9e4d9",
-                "surface-variant": "#e7dccf",
-                "on-surface": "#141016",
-                "on-surface-variant": "#3b2e34",
-                "primary": "#b56f7e",
-                "primary-container": "#f3e6ea",
-                "on-primary": "#ffffff",
-                "on-primary-container": "#8e5566",
-                "secondary": "#c9a227",
-                "secondary-container": "#f5e9d1",
-                "on-secondary": "#ffffff",
-                "on-secondary-container": "#a6841a",
-                "outline": "#e7dccf",
-                "outline-variant": "#d9ccbf"
-              },
-              "borderRadius": {
-                "DEFAULT": "4px",
-                "lg": "10px",
-                "xl": "16px",
-                "full": "9999px"
-              },
-              "spacing": {
-                "margin-mobile": "1rem",
-                "section-gap": "4rem",
-                "container-max": "980px",
-                "gutter": "1.5rem",
-                "unit": "0.25rem"
-              },
-              "fontFamily": {
-                "body": ["Manrope"],
-                "headline": ["Playfair Display"],
-                "display": ["Playfair Display"]
-              }
-            }
-          }
-        }
-      </script>
-<style>
-    body {
-      min-height: max(884px, 100dvh);
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zuri Hair Studio — Ongata Rongai</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --bg-cream: #f9f7f2;
+      --bg-sand: #f2efe7;
+      --green-dark: #1c3a27;
+      --green-dark-hover: #142b1c;
+      --green-lime: #d3e89a;
+      --text-primary: #1a241d;
+      --text-muted: #5a635c;
+      --border-light: #e2dfd7;
+      --font-serif: "Cormorant Garamond", Georgia, serif;
+      --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
     }
-    .rose-border { border: 1px solid #e7dccf; }
-    .rose-border-top { border-top: 3px solid #b56f7e; }
-    .gold-accent { color: #c9a227; }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: var(--bg-cream);
+      color: var(--text-primary);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    .eyebrow {
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    /* Buttons */
+    .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background-color: var(--green-dark);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 500;
+      padding: 12px 22px;
+      border-radius: 999px;
+      transition: background-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .btn-pill:hover {
+      background-color: var(--green-dark-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-pill svg {
+      width: 13px;
+      height: 13px;
+    }
+
+    /* Header / Nav */
+    header {
+      padding: 24px 0;
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .brand-logo {
+      font-family: var(--font-serif);
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: -0.02em;
+      color: var(--green-dark);
+    }
+
+    .brand-sub {
+      font-size: 9px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      font-size: 13px;
+      color: var(--text-primary);
+    }
+
+    .nav-links a:not(.btn-pill):hover {
+      color: var(--green-dark);
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 36px 0 68px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      align-items: center;
+      gap: 56px;
+    }
+
+    .hero-eyebrow {
+      margin-bottom: 18px;
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(46px, 5.2vw, 68px);
+      font-weight: 400;
+      line-height: 1.03;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin-bottom: 24px;
+    }
+
+    .hero-title em {
+      font-style: italic;
+    }
+
+    .hero-desc {
+      max-width: 390px;
+      color: var(--text-muted);
+      font-size: 14px;
+      line-height: 1.65;
+      margin-bottom: 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      margin-bottom: 24px;
+      flex-wrap: wrap;
+    }
+
+    .link-secondary {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--text-primary);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .link-secondary:hover {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    .hero-meta {
+      font-size: 10px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .hero-arch {
+      width: 100%;
+      max-width: 460px;
+      margin-left: auto;
+      aspect-ratio: 4 / 4.6;
+      border-radius: 240px 240px 16px 16px;
+      overflow: hidden;
+      background-color: #dfd6c9;
+    }
+
+    .hero-arch img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+    }
+
+    /* Ticker Strip */
+    .ticker-bar {
+      background-color: var(--green-lime);
+      padding: 13px 0;
+      border-top: 1px solid rgba(28, 58, 39, 0.08);
+      border-bottom: 1px solid rgba(28, 58, 39, 0.08);
+    }
+
+    .ticker-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--green-dark);
+    }
+
+    /* Shared Section Header */
+    .section-pad {
+      padding: 84px 0;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      margin-bottom: 44px;
+      flex-wrap: wrap;
+    }
+
+    .section-title {
+      font-family: var(--font-serif);
+      font-size: clamp(32px, 3.6vw, 44px);
+      font-weight: 400;
+      line-height: 1.12;
+      letter-spacing: -0.015em;
+      margin-top: 8px;
+    }
+
+    .section-side-note {
+      max-width: 250px;
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.55;
+      text-align: right;
+    }
+
+    /* Services Section */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 36px;
+    }
+
+    .service-card {
+      border-top: 1px solid var(--border-light);
+      padding-top: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .service-num {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+      display: block;
+    }
+
+    .service-card h3 {
+      font-family: var(--font-serif);
+      font-size: 24px;
+      font-weight: 500;
+      margin-bottom: 10px;
+      color: var(--text-primary);
+    }
+
+    .service-card p {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 22px;
+    }
+
+    .card-link {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--green-dark);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .card-link:hover {
+      text-decoration: underline;
+      text-underline-offset: 4px;
+    }
+
+    /* Moodboard / Our Work */
+    .moodboard-section {
+      background-color: var(--bg-sand);
+    }
+
+    .moodboard-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .look-card-img {
+      aspect-ratio: 4 / 4.4;
+      border-radius: 10px;
+      overflow: hidden;
+      background-color: #e2dcd2;
+      margin-bottom: 14px;
+    }
+
+    .look-card-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+
+    .look-card:hover .look-card-img img {
+      transform: scale(1.03);
+    }
+
+    .look-card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .look-card h3 {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 500;
+      line-height: 1.2;
+    }
+
+    .look-tag {
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      margin-top: 4px;
+      display: block;
+    }
+
+    .look-arrow {
+      font-size: 14px;
+      color: var(--text-primary);
+      padding-top: 2px;
+    }
+
+    /* Studio Feature (Dark Forest Green) */
+    .studio-section {
+      background-color: var(--green-dark);
+      color: #f4f3ee;
+    }
+
+    .studio-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      align-items: center;
+      gap: 64px;
+    }
+
+    .studio-img {
+      aspect-ratio: 4 / 4.2;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+
+    .studio-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .studio-section .eyebrow {
+      color: rgba(244, 243, 238, 0.65);
+    }
+
+    .studio-section .section-title {
+      color: #ffffff;
+      margin-bottom: 20px;
+    }
+
+    .studio-desc {
+      color: rgba(244, 243, 238, 0.8);
+      font-size: 14px;
+      line-height: 1.7;
+      max-width: 440px;
+      margin-bottom: 28px;
+    }
+
+    .studio-list {
+      list-style: none;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .studio-list li {
+      padding: 13px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+      font-size: 13px;
+      color: rgba(244, 243, 238, 0.9);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .studio-list li::before {
+      content: "";
+      width: 14px;
+      height: 1px;
+      background-color: var(--green-lime);
+      display: inline-block;
+    }
+
+    /* Booking Steps */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 36px;
+    }
+
+    .step-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background-color: #e6f0cb;
+      color: var(--green-dark);
+      font-size: 10px;
+      font-weight: 600;
+      margin-bottom: 16px;
+    }
+
+    .step-card h3 {
+      font-family: var(--font-serif);
+      font-size: 22px;
+      font-weight: 500;
+      margin-bottom: 8px;
+    }
+
+    .step-card p {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* CTA Banner */
+    .cta-banner {
+      background-color: var(--green-lime);
+      text-align: center;
+      padding: 76px 24px;
+    }
+
+    .cta-banner .eyebrow {
+      color: var(--green-dark);
+      opacity: 0.75;
+    }
+
+    .cta-banner h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(34px, 4vw, 48px);
+      font-weight: 400;
+      color: var(--green-dark);
+      margin: 10px 0 12px;
+      line-height: 1.15;
+    }
+
+    .cta-banner p {
+      color: var(--green-dark);
+      opacity: 0.85;
+      font-size: 14px;
+      margin-bottom: 26px;
+    }
+
+    .cta-note {
+      display: block;
+      margin-top: 18px;
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--green-dark);
+      opacity: 0.7;
+    }
+
+    /* Footer */
+    footer {
+      padding: 44px 0 28px;
+      background-color: var(--bg-cream);
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 24px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border-light);
+      flex-wrap: wrap;
+    }
+
+    .footer-tagline {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .footer-nav {
+      display: flex;
+      gap: 28px;
+      font-size: 12px;
+      color: var(--text-muted);
+      flex-wrap: wrap;
+    }
+
+    .footer-nav a:hover {
+      color: var(--text-primary);
+    }
+
+    .footer-bottom {
+      padding-top: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      color: var(--text-muted);
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-grid,
+      .studio-grid {
+        grid-template-columns: 1fr;
+        gap: 36px;
+      }
+
+      .hero-arch {
+        margin: 0 auto;
+        max-width: 380px;
+      }
+
+      .services-grid,
+      .moodboard-grid,
+      .steps-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .section-side-note {
+        text-align: left;
+      }
+
+      .nav-links a:not(.btn-pill) {
+        display: none;
+      }
+    }
   </style>
 </head>
-<body class="bg-background text-on-surface font-body antialiased pb-[88px] pt-16">
+<body>
 
-<!-- TopAppBar -->
-<header class="fixed top-0 w-full z-50 bg-background/80 backdrop-blur-sm border-b border-outline-variant/30 shadow-sm flex justify-between items-center px-margin-mobile h-16">
-  <button aria-label="Menu" class="text-on-surface-variant hover:opacity-80 transition-opacity active:scale-95 transition-transform">
-    <span aria-hidden="true" class="material-symbols-outlined" data-icon="menu">menu</span>
-  </button>
-  <div class="font-headline text-headline-lg font-bold text-primary tracking-tight">LH</div>
-  <a href="https://wa.me/254706184903?text=Hi%20Lustre,%20I%20want%20to%20book%20a%20hair%20appointment." class="bg-primary text-on-primary font-label-md text-label-md py-2 px-4 rounded-full text-center shadow-sm w-32">
-    WhatsApp
-  </a>
-</header>
+  <!-- Header -->
+  <header>
+    <div class="container nav-inner">
+      <a href="#" class="brand">
+        <span class="brand-logo">zuri.</span>
+        <span class="brand-sub">Hair Studio</span>
+      </a>
 
-<main class="md:hidden">
+      <nav class="nav-links">
+        <a href="#services">Services</a>
+        <a href="#work">Our work</a>
+        <a href="#studio">The studio</a>
+        <a href="https://wa.me/254700000000" target="_blank" rel="noopener" class="btn-pill">
+          Let's talk hair
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </nav>
+    </div>
+  </header>
 
-<!-- Hero Section -->
-<section class="px-margin-mobile pt-10 pb-12">
-  <div class="text-center mb-10">
-    <span class="inline-block bg-primary-container/40 backdrop-blur-sm text-on-primary-container border border-outline-variant px-4 py-1.5 rounded-full font-label-sm text-label-sm mb-3">Rongai, Nairobi</span>
-    <h1 class="font-display text-[3rem] font-bold text-on-surface mb-4 leading-tight">I do hair.</h1>
-    <p class="font-body text-lg text-on-surface-variant max-w-[44ch] mx-auto mb-8 leading-relaxed">
-      Braids, colour, blow-outs, keratin, bridal hair and kids cuts. I work out of my home salon in Rongai. Send me a message on WhatsApp and we'll fix a time.
-    </p>
-    <a href="https://wa.me/254706184903?text=Hi%20Lustre,%20I%20want%20to%20book%20a%20hair%20appointment.%20Please%20share%20your%20availability%20and%20prices." class="bg-primary text-on-primary font-label-md text-label-md py-5 px-8 rounded-xl shadow-sm w-full">
-      Message me on WhatsApp
-    </a>
-  </div>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow hero-eyebrow">Ongata Rongai · By Appointment</p>
+        <h1 class="hero-title">
+          Good hair.<br />
+          Great energy.<br />
+          <em>Unapologetically</em><br />
+          you.
+        </h1>
+        <p class="hero-desc">
+          From fresh braids to your natural crown, find a look that feels like you.
+          A little self-care, right here in Ongata Rongai.
+        </p>
 
-  <div class="rounded-xl overflow-hidden mb-8 rose-border shadow-sm relative h-[420px]">
-    <div class="absolute inset-0 bg-surface-container flex items-center justify-center">
-      <span class="text-on-surface-variant text-headline-md font-headline italic">Your photo here</span>
+        <div class="hero-actions">
+          <a href="https://wa.me/254700000000" target="_blank" rel="noopener" class="btn-pill">
+            Book on WhatsApp
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6">
+              <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+          <a href="#work" class="link-secondary">Explore our styles ↓</a>
+        </div>
+
+        <p class="hero-meta">By Appointment · Ongata Rongai · Nairobi</p>
+      </div>
+
+      <div class="hero-arch">
+        <!-- Replace src with your 1st hero portrait image -->
+        <img src="images/hero-braids.jpg" alt="Smiling woman with long braids at Zuri Hair Studio" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Lime Ticker Strip -->
+  <div class="ticker-bar">
+    <div class="container ticker-inner">
+      <span>Braids &amp; Protective Styles</span>
+      <span>Healthy Natural Hair</span>
+      <span>Wigs &amp; Weaves</span>
+      <span>A Little Time For You</span>
     </div>
   </div>
-</section>
 
-<!-- About -->
-<section class="px-margin-mobile py-12 bg-surface-container">
-  <div class="flex items-center gap-3 mb-8">
-    <div class="w-2 h-2 bg-primary rotate-45"></div>
-    <h2 class="font-headline text-headline-lg text-on-surface">About me</h2>
-  </div>
-  <h3 class="font-display text-headline-lg-mobile text-on-surface mb-6">Hi, I'm the stylist behind Lustre Hair.</h3>
-  <p class="font-body text-body-lg text-on-surface-variant mb-6 leading-relaxed">
-    I've been doing hair for years, mostly out of my home in Rongai. No big salon, no receptionist — just me and my clients. If you want natural-looking braids, a clean blow-out, colour that actually suits you, or something for your wedding day, send me a message and we'll talk.
-  </p>
-  <p class="font-body text-body-lg text-on-surface-variant mb-8 leading-relaxed">
-    I don't have a price list online because every head of hair is different. Tell me what you want on WhatsApp and I'll give you an honest quote.
-  </p>
-  <a href="https://wa.me/254706184903?text=Hi%20Lustre,%20I%20want%20a%20quote%20for%20a%20hair%20service." class="bg-transparent text-primary rose-border font-label-md text-label-md py-4 px-8 rounded-xl text-center inline-block">
-    Ask for a quote on WhatsApp
-  </a>
-</section>
+  <!-- Services Section -->
+  <section id="services" class="section-pad">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">A style for every version of you</span>
+          <h2 class="section-title">Your hair, in good hands.</h2>
+        </div>
+        <p class="section-side-note">
+          A fresh look or a little maintenance—let's find what your crown needs.
+        </p>
+      </div>
 
-<!-- Services -->
-<section class="px-margin-mobile py-12">
-  <div class="flex items-center gap-3 mb-8">
-    <div class="w-2 h-2 bg-primary rotate-45"></div>
-    <h2 class="font-headline text-headline-lg text-on-surface">Services</h2>
-  </div>
-  <div class="grid grid-cols-1 gap-4" id="services-list">
-    <!-- injected by script -->
-  </div>
-  <p class="font-body text-sm text-on-surface-variant text-center mt-10">Prices vary by hair length and thickness. Send me a photo on WhatsApp for a real quote.</p>
-</section>
+      <div class="services-grid">
+        <article class="service-card">
+          <div>
+            <span class="service-num">01</span>
+            <h3>Braids &amp; twists</h3>
+            <p>
+              Knotless, box braids, cornrows &amp; twists. Protective styles with a
+              personal touch.
+            </p>
+          </div>
+          <a href="https://wa.me/254700000000?text=Hi%20Zuri%2C%20I'd%20love%20to%20book%20braids%20or%20twists." target="_blank" rel="noopener" class="card-link">
+            Find your braid style ↗
+          </a>
+        </article>
 
-<!-- Gallery -->
-<section class="px-margin-mobile py-12 bg-surface-container">
-  <div class="flex items-center gap-3 mb-8">
-    <div class="w-2 h-2 bg-primary rotate-45"></div>
-    <h2 class="font-headline text-headline-lg text-on-surface">My work</h2>
-  </div>
-  <p class="font-body text-body-lg text-on-surface-variant mb-8">Photos from real clients. Tap to see bigger.</p>
+        <article class="service-card">
+          <div>
+            <span class="service-num">02</span>
+            <h3>Natural hair care</h3>
+            <p>
+              Wash days, deep conditioning and styling that celebrates your
+              natural texture.
+            </p>
+          </div>
+          <a href="https://wa.me/254700000000?text=Hi%20Zuri%2C%20I'd%20love%20to%20book%20natural%20hair%20care." target="_blank" rel="noopener" class="card-link">
+            Love your natural hair ↗
+          </a>
+        </article>
 
-  <div class="grid grid-cols-3 gap-3" id="gallery-grid">
-    <!-- injected by script -->
-  </div>
-
-  <div class="text-center mt-10">
-    <a href="https://wa.me/254706184903?text=Hi%20Lustre,%20I%20saw%20your%20portfolio%20and%20I%20'd%20like%20to%20book%20an%20appointment." class="bg-primary text-on-primary font-label-md text-label-md py-4 px-8 rounded-xl shadow-sm inline-block">
-      Book this look via WhatsApp
-    </a>
-  </div>
-</section>
-
-<!-- Contact -->
-<section class="px-margin-mobile py-12">
-  <div class="max-w-[700px] mx-auto bg-surface-container rose-border rounded-xl p-10 shadow-sm text-center">
-    <div class="flex items-center gap-3 justify-center mb-6">
-      <div class="w-2 h-2 bg-primary rotate-45"></div>
-      <h2 class="font-headline text-headline-lg text-on-surface">Get in touch</h2>
+        <article class="service-card">
+          <div>
+            <span class="service-num">03</span>
+            <h3>Wigs &amp; weaves</h3>
+            <p>
+              A seamless install, a fresh restyle or a new look. Beautifully
+              blended, beautifully you.
+            </p>
+          </div>
+          <a href="https://wa.me/254700000000?text=Hi%20Zuri%2C%20I'd%20love%20to%20book%20a%20wig%20or%20weave%20install." target="_blank" rel="noopener" class="card-link">
+            Switch up your look ↗
+          </a>
+        </article>
+      </div>
     </div>
-    <h3 class="font-display text-headline-lg-mobile text-on-surface mb-4">WhatsApp is fastest</h3>
-    <p class="font-body text-body-lg text-on-surface-variant mb-8">
-      Send me your name, what you want done, and when you'd like to come in. I'll reply as soon as I can.
-    </p>
-    <a href="https://wa.me/254706184903?text=Hi%20Lustre,%20I%20want%20to%20book%20an%20appointment." class="bg-primary text-on-primary font-label-md text-label-md py-5 px-10 rounded-xl shadow-sm inline-flex items-center justify-center gap-2">
-      <span class="material-symbols-outlined" data-icon="smartphone">smartphone</span>
-      Message me
-    </a>
-  </div>
-</section>
+  </section>
 
-</main>
+  <!-- Moodboard / Our Work -->
+  <section id="work" class="section-pad moodboard-section">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">The Moodboard</span>
+          <h2 class="section-title">Find your next “that’s me”.</h2>
+        </div>
+        <p class="section-side-note">
+          A little inspiration for your next appointment.
+        </p>
+      </div>
 
-<!-- BottomNavBar -->
-<nav class="fixed bottom-0 left-0 w-full z-50 rounded-t-full bg-surface-container-high shadow-[0_-4px_20px_rgba(20,16,22,0.05)] flex justify-around items-center py-3 px-4">
-  <button class="flex flex-col items-center justify-center bg-primary text-on-primary rounded-full px-4 py-1 hover:opacity-90 transition-opacity active:scale-90 transition-transform duration-200">
-    <span aria-hidden="true" class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
-    <span class="font-label-sm text-label-sm mt-1">Home</span>
-  </button>
-  <button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors active:scale-90 transition-transform duration-200">
-    <span aria-hidden="true" class="material-symbols-outlined" data-icon="person">person</span>
-    <span class="font-label-sm text-label-sm mt-1">About</span>
-  </button>
-  <button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors active:scale-90 transition-transform duration-200">
-    <span aria-hidden="true" class="material-symbols-outlined" data-icon="photo_library">photo_library</span>
-    <span class="font-label-sm text-label-sm mt-1">Work</span>
-  </button>
-  <button class="flex flex-col items-center justify-center text-on-surface-variant hover:text-primary transition-colors active:scale-90 transition-transform duration-200">
-    <span aria-hidden="true" class="material-symbols-outlined" data-icon="smartphone">smartphone</span>
-    <span class="font-label-sm text-label-sm mt-1">Book</span>
-  </button>
-</nav>
+      <div class="moodboard-grid">
+        <a href="https://wa.me/254700000000?text=Hi%20Zuri%2C%20I%20love%20the%20Knotless%20%26%20effortless%20look!" target="_blank" rel="noopener" class="look-card">
+          <div class="look-card-img">
+            <!-- Replace src with your 2nd image -->
+            <img src="images/look-knotless.jpg" alt="Knotless braids look" />
+          </div>
+          <div class="look-card-footer">
+            <div>
+              <h3>Knotless &amp; effortless</h3>
+              <span class="look-tag">Braids</span>
+            </div>
+            <span class="look-arrow">↗</span>
+          </div>
+        </a>
 
-<!-- Footer -->
-<footer class="bg-on-surface text-background py-16 px-margin-mobile border-t border-outline-variant/20">
-  <div class="max-w-[980px] mx-auto grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
-    <div>
-      <div class="font-headline text-headline-lg font-bold text-background tracking-tight mb-3"><span class="text-primary">Lustre</span> Hair</div>
-      <p class="font-body text-sm text-background/70 max-w-[26ch]">Professional hair styling in Rongai, Nairobi. Braids, colour, blow-outs, keratin, bridal hair and kids cuts.</p>
+        <a href="https://wa.me/254700000000?text=Hi%20Zuri%2C%20I%20love%20the%20Naturally%2C%20you%20look!" target="_blank" rel="noopener" class="look-card">
+          <div class="look-card-img">
+            <!-- Replace src with your 3rd image -->
+            <img src="images/look-natural.jpg" alt="Natural afro crown styling" />
+          </div>
+          <div class="look-card-footer">
+            <div>
+              <h3>Naturally, you</h3>
+              <span class="look-tag">Natural Hair</span>
+            </div>
+            <span class="look-arrow">↗</span>
+          </div>
+        </a>
+
+        <a href="https://wa.me/254700000000?text=Hi%20Zuri%2C%20I%20love%20The%20sleek%20switch-up%20look!" target="_blank" rel="noopener" class="look-card">
+          <div class="look-card-img">
+            <!-- Replace src with your 4th image -->
+            <img src="images/look-bob.jpg" alt="Sleek blunt bob wig install" />
+          </div>
+          <div class="look-card-footer">
+            <div>
+              <h3>The sleek switch-up</h3>
+              <span class="look-tag">Wigs &amp; Weaves</span>
+            </div>
+            <span class="look-arrow">↗</span>
+          </div>
+        </a>
+      </div>
     </div>
-    <div>
-      <h4 class="font-label-md text-label-md text-primary uppercase tracking-wider mb-6">Contact</h4>
-      <ul class="space-y-3">
-        <li><a href="https://wa.me/254706184903" class="font-body text-body-md text-background hover:text-primary-container transition-colors">WhatsApp: +254 706 184 903</a></li>
-        <li><a href="tel:+254706184903" class="font-body text-body-md text-background hover:text-primary-container transition-colors">Call: +254 706 184 903</a></li>
-      </ul>
-    </div>
-    <div>
-      <h4 class="font-label-md text-label-md text-primary uppercase tracking-wider mb-6">Hours</h4>
-      <ul class="space-y-3 font-body text-body-md text-background/70">
-        <li><strong class="text-background">Tue – Sat:</strong> 9am – 6pm</li>
-        <li><strong class="text-background">Sun:</strong> 10am – 4pm</li>
-        <li><strong class="text-background">Mon:</strong> Closed</li>
-      </ul>
-    </div>
-    <div>
-      <h4 class="font-label-md text-label-md text-primary uppercase tracking-wider mb-6">Visit</h4>
-      <ul class="space-y-3 font-body text-body-md text-background/70">
-        <li>Rongai, Nairobi</li>
-        <li>Kenya</li>
-      </ul>
-    </div>
-  </div>
-  <div class="border-t border-outline-variant/20 pt-8 text-center">
-    <p class="font-body text-sm text-background/50">&copy; Lustre Hair. Photos are from real clients.</p>
-  </div>
-</footer>
+  </section>
 
-<!-- WhatsApp float -->
-<a href="https://wa.me/254706184903?text=Hi%20Lustre,%20I%20want%20to%20book%20a%20hair%20appointment." class="fixed bottom-[1.5rem] right-[1.5rem] z-40" aria-label="WhatsApp">
-  <button class="bg-[#25d366] text-white font-label-md text-label-md py-3 px-6 rounded-full shadow-lg flex items-center justify-center gap-2 hover:bg-[#1fb057] transition-colors active:scale-95 transition-transform">
-    <span class="material-symbols-outlined" data-icon="smartphone">smartphone</span>
-    <span>WhatsApp</span>
-  </button>
-</a>
+  <!-- Studio Section -->
+  <section id="studio" class="section-pad studio-section">
+    <div class="container studio-grid">
+      <div class="studio-img">
+        <!-- Replace src with your 5th image (stylist braiding client) -->
+        <img src="images/studio-stylist.jpg" alt="Stylist braiding client's hair inside Zuri studio" />
+      </div>
 
-<!-- Lightbox -->
-<div class="fixed inset-0 z-60 hidden items-center justify-center bg-[rgba(20,16,22,0.75)] backdrop-blur-sm p-4 opacity-0 transition-opacity duration-250" id="lightbox">
-  <button class="absolute top-[-45px] right-0 bg-transparent border-none text-white text-[2rem] leading-none hover:opacity-70" id="lightbox-close" aria-label="Close">&times;</button>
-  <div class="relative max-w-[85vw] max-h-[75vh] flex flex-col items-center" id="lightbox-content">
-    <div class="text-background text-headline-lg font-headline mt-4" id="lightbox-caption"></div>
-  </div>
-</div>
+      <div>
+        <span class="eyebrow">Your neighbourhood studio</span>
+        <h2 class="section-title">
+          More than a hairstyle.<br />
+          A moment for you.
+        </h2>
+        <p class="studio-desc">
+          A fresh style has a way of changing your whole mood. Zuri is a
+          welcoming space in Ongata Rongai to slow down, feel cared for, and
+          leave feeling like yourself—only a little more radiant.
+        </p>
 
-<script type="module" src="script.js"></script></body></html>
+        <ul class="studio-list">
+          <li>Your texture, celebrated</li>
+          <li>Your style, thoughtfully considered</li>
+          <li>Your experience, always personal</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works / Booking Steps -->
+  <section class="section-pad">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">How to get into the chair</span>
+          <h2 class="section-title">Your next look starts with hello.</h2>
+        </div>
+        <p class="section-side-note">
+          A simple chat. A style made for you.
+        </p>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-card">
+          <span class="step-badge">01</span>
+          <h3>Send your inspiration</h3>
+          <p>
+            Share your favourite style, your hair needs and when you'd like to
+            visit.
+          </p>
+        </div>
+
+        <div class="step-card">
+          <span class="step-badge">02</span>
+          <h3>Let’s make a plan</h3>
+          <p>
+            We'll talk through the look, confirm the price and find a time that
+            works.
+          </p>
+        </div>
+
+        <div class="step-card">
+          <span class="step-badge">03</span>
+          <h3>Come as you are</h3>
+          <p>
+            We'll share the location and any prep tips. Then it's time for a
+            little you-time.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bottom CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <span class="eyebrow">Ongata Rongai · Kenya</span>
+      <h2>Your good hair day is calling.</h2>
+      <p>Tell us what you're dreaming of. Let's bring your next look to life.</p>
+      <a href="https://wa.me/254700000000" target="_blank" rel="noopener" class="btn-pill">
+        Let's book your look
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6">
+          <path d="M4.5 11.5L11.5 4.5M11.5 4.5H5.5M11.5 4.5V10.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+      <span class="cta-note">Chats on WhatsApp · Usually replies within an hour</span>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <a href="#" class="brand-logo">zuri.</a>
+          <p class="footer-tagline">Good hair. Great energy.</p>
+        </div>
+
+        <div class="footer-nav">
+          <a href="#services">Services</a>
+          <a href="#work">Our work</a>
+          <a href="#studio">The studio</a>
+          <a href="https://wa.me/254700000000" target="_blank" rel="noopener">Book an appointment</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Zuri Hair Studio · Ongata Rongai, Kenya</span>
+        <span>Made for good hair</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
