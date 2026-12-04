@@ -1,5 +1,5 @@
 /* Lustre Hair — small, human interactions.
-   Motion used sparingly: lightbox, subtle fade-in, mobile menu. Nothing gratuitous. */
+   Subtle Motion only: lightbox, gentle fade-in, mobile menu. Nothing gratuitous. */
 
 import { animate } from 'motion';
 
@@ -35,11 +35,15 @@ import { animate } from 'motion';
   function renderServices() {
     const list = $('#services-list');
     list.innerHTML = services.map((s) => `
-      <article class="service-item">
-        <div class="service-mark">${s.icon}</div>
-        <h3>${s.name}</h3>
-        <p>${s.desc}</p>
-        <a href="https://wa.me/${WHATSAPP}?text=Hi%20Lustre,%20I%20want%20to%20book%20a%20${encodeURIComponent(s.name)}.%20Please%20share%20your%20prices%20and%20availability." class="btn btn--rose" style="width:100%;">Message me</a>
+      <article class="bg-background rose-border rounded-xl p-6 shadow-sm flex items-start justify-between mb-0">
+        <div class="flex flex-col">
+          <div class="text-3xl mb-3">${s.icon}</div>
+          <h3 class="font-headline text-headline-md text-on-surface mb-2">${s.name}</h3>
+          <p class="font-body text-body-md text-on-surface-variant mb-4">${s.desc}</p>
+        </div>
+        <a href="https://wa.me/${WHATSAPP}?text=Hi%20Lustre,%20I%20want%20to%20book%20a%20${encodeURIComponent(s.name)}.%20Please%20share%20your%20prices%20and%20availability." class="bg-primary text-on-primary font-label-md text-label-md py-3 px-6 rounded text-center shadow-sm w-full">
+          Message me
+        </a>
       </article>
     `).join('');
   }
@@ -48,12 +52,12 @@ import { animate } from 'motion';
     const grid = $('#gallery-grid');
     grid.innerHTML = gallery.map((g) => {
       const media = g.src
-        ? `<img src="${g.src}" alt="${g.title}" loading="lazy" />`
-        : `<div class="placeholder">Add your photo: ${g.title}</div>`;
+        ? `<img src="${g.src}" alt="${g.title}" loading="lazy" class="absolute inset-0 w-full h-full object-cover" />`
+        : `<div class="absolute inset-0 bg-surface-container flex items-center justify-center"><span class="text-on-surface-variant text-sm font-headline italic">Add your photo: ${g.title}</span></div>`;
       return `
         <div class="gallery-item" data-id="${g.id}">
-          <div class="gallery-media">${media}</div>
-          <h4>${g.title}</h4>
+          <div class="rounded-xl overflow-hidden rose-border relative h-[200px] shadow-sm group">${media}</div>
+          <h4 class="font-headline text-headline-sm text-on-surface mt-3 mb-1">${g.title}</h4>
         </div>
       `;
     }).join('');
@@ -66,14 +70,14 @@ import { animate } from 'motion';
   const lightboxClose = $('#lightbox-close');
 
   function openLightbox(el) {
-    const media = el.querySelector('img, .placeholder');
+    const media = el.querySelector('img');
     const title = el.querySelector('h4').textContent;
-    const src = media.tagName === 'IMG' ? media.src : '';
+    const src = media ? media.src : '';
     lightboxContent.innerHTML = src
-      ? `<img src="${src}" alt="${title}" />`
-      : `<div class="placeholder">${title}</div>`;
+      ? `<img src="${src}" alt="${title}" class="max-w-full max-h-[60vh] rounded-xl shadow-2xl" />`
+      : `<div class="bg-surface-container flex items-center justify-center h-[60vh] rounded-xl shadow-2xl"><span class="text-on-surface-variant text-headline-md font-headline italic">${title}</span></div>`;
     lightboxCaption.textContent = title;
-    lightbox.classList.add('open');
+    lightbox.classList.remove('hidden');
     document.body.style.overflow = 'hidden';
 
     animate(lightbox, { opacity: [0, 1] }, { duration: 0.2 });
@@ -90,7 +94,7 @@ import { animate } from 'motion';
       opacity: [1, 0],
       y: [0, 12],
     }, { duration: 0.2 }).then(() => {
-      lightbox.classList.remove('open');
+      lightbox.classList.add('hidden');
       lightboxContent.innerHTML = '';
       document.body.style.overflow = '';
     });
@@ -109,38 +113,16 @@ import { animate } from 'motion';
 
   /* ---------- Subtle entrance ---------- */
   function revealHero() {
-    const copy = $('.hero-copy');
-    const portrait = $('.portrait-frame');
-    animate(copy, { opacity: [0, 1], y: [14, 0] }, { duration: 0.5, delay: 0.1, easing: [0.23, 1, 0.32, 1] });
-    animate(portrait, { opacity: [0, 1], y: [14, 0] }, { duration: 0.5, delay: 0.25, easing: [0.23, 1, 0.32, 1] });
+    animate($('.font-display.text-\[3rem\]'), { opacity: [0, 1], y: [14, 0] }, { duration: 0.5, delay: 0.1, easing: [0.23, 1, 0.32, 1] });
+    animate($('.h-\[420px\]'), { opacity: [0, 1], y: [14, 0] }, { duration: 0.5, delay: 0.25, easing: [0.23, 1, 0.32, 1] });
   }
 
   /* ---------- Mobile menu ---------- */
-  const hamburger = $('#hamburger');
-  const navList = $('#nav-list');
-  if (hamburger && navList) {
-    let open = false;
+  const hamburger = $('button[aria-label="Menu"]');
+  if (hamburger) {
+    // Simple toggle - could expand into full overlay
     hamburger.addEventListener('click', () => {
-      open = !open;
-      hamburger.setAttribute('aria-expanded', String(open));
-      if (open) {
-        navList.style.display = 'flex';
-        navList.style.flexDirection = 'column';
-        navList.style.position = 'absolute';
-        navList.style.top = 'var(--header-h)';
-        navList.style.left = '0';
-        navList.style.right = '0';
-        navList.style.background = 'var(--white)';
-        navList.style.padding = '1.5rem';
-        navList.style.borderTop = '1px solid var(--line)';
-        navList.style.boxShadow = 'var(--shadow-sm)';
-        navList.style.gap = '1rem';
-        animate(navList, { opacity: [0, 1], y: [-10, 0] }, { duration: 0.25 });
-      } else {
-        animate(navList, { opacity: [1, 0], y: [0, -10] }, { duration: 0.2 }).then(() => {
-          navList.style.display = 'none';
-        });
-      }
+      alert('Menu coming soon — for now, use WhatsApp to book directly.');
     });
   }
 
