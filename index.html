@@ -3,35 +3,43 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Lustre Hair Atelier — Book Your Hair Appointment in Nairobi</title>
-  <meta name="description" content="Lustre Hair Atelier is a Nairobi hair salon for braids, color, blow-outs, keratin treatments and bridal hair. Book online with your favourite stylist. Transparent KSh pricing." />
+  <title>Lustre Hair Atelier — Nairobi Hair Stylist | Book via WhatsApp</title>
+  <meta name="description" content="Lustre Hair Atelier — professional hair styling in Rongai, Nairobi. Braids, color, blow-outs, keratin, bridal hair and kids cuts. View my portfolio and book via WhatsApp." />
   <link rel="canonical" href="https://lustrehair.co.ke/" />
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Lustre Hair Atelier — Nairobi Hair Salon" />
-  <meta property="og:description" content="Braids, color, blow-outs, keratin and bridal hair in Nairobi. Book online with your favourite stylist." />
+  <meta property="og:title" content="Lustre Hair Atelier — Nairobi Hair Stylist" />
+  <meta property="og:description" content="Professional hair styling in Rongai, Nairobi. View my portfolio and book via WhatsApp." />
   <meta property="og:url" content="https://lustrehair.co.ke/" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="icon" href="assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" />
   <link rel="stylesheet" href="styles/style.css" />
+  <script type="importmap">
+    {
+      "imports": {
+        "motion": "https://esm.sh/motion"
+      }
+    }
+  </script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "HairSalon",
+    "@type": "BeautySalon",
     "name": "Lustre Hair Atelier",
     "url": "https://lustrehair.co.ke/",
     "telephone": "+254700000000",
-    "priceRange": "KSh 1,200–KSh 15,000",
+    "priceRange": "Contact for pricing",
     "areaServed": "Nairobi, Kenya",
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "Muthithi Road, Westlands",
+      "streetAddress": "Muthithi Road, Rongai",
       "addressLocality": "Nairobi",
       "addressCountry": "KE"
     },
     "openingHoursSpecification": [
-      {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:00","closes":"18:00"},
+      {"@type":"OpeningHoursSpecification","dayOfWeek":["Tuesday","Wednesday","Thursday","Friday","Saturday"],"opens":"09:00","closes":"18:00"},
       {"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"10:00","closes":"16:00"}
     ]
   }
@@ -39,7 +47,7 @@
 </head>
 <body>
 
-  <header class="site-header" id="site-header">
+  <header class="site-header" id="site-header" data-reveal data-reveal-delay="0.05">
     <div class="header-inner container">
       <a class="logo" href="./" aria-label="Lustre Hair Atelier">
         <div class="logo-mark">✂</div>
@@ -47,35 +55,35 @@
       </a>
 
       <nav class="nav" aria-label="Main navigation">
-        <ul class="nav-list">
+        <ul class="nav-list" id="nav-list">
           <li><a class="nav-link" href="#services">Services</a></li>
-          <li><a class="nav-link" href="#stylists">Stylists</a></li>
-          <li><a class="nav-link" href="#how-it-works">How it works</a></li>
-          <li><a class="nav-link" href="#book">Book</a></li>
+          <li><a class="nav-link" href="#gallery">Portfolio</a></li>
           <li><a class="nav-link" href="#contact">Contact</a></li>
         </ul>
       </nav>
 
       <div class="header-actions">
         <a class="phone-link" href="tel:+254700000000">+254 700 000 000</a>
-        <a href="https://wa.me/254700000000?text=Hi%20Lustre,%20I%27d%20like%20to%20book%20a%20hair%20appointment.%20Please%20share%20availability." class="btn btn--ghost header-whatsapp" aria-label="Chat on WhatsApp">
+        <a href="https://wa.me/254700000000?text=Hi%20Lustre,%20I%27d%20like%20to%20book%20a%20hair%20appointment.%20Please%20share%20availability%20and%20pricing." class="btn btn--rose header-whatsapp" aria-label="Chat on WhatsApp">
           <svg class="whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.2a8.8 8.8 0 0 0-7.56 13.3L3.2 20.8l4.45-1.17A8.8 8.8 0 1 0 12 3.2Zm0 15.9a7.1 7.1 0 0 1-3.63-1l-.26-.16-2.64.69.71-2.57-.17-.27A7.1 7.1 0 1 1 12 19.1Zm3.9-5.2c-.21-.1-1.25-.62-1.44-.69-.19-.07-.33-.1-.47.1-.14.21-.54.69-.66.83-.12.14-.24.16-.45.05-.21-.1-.88-.32-1.68-1.03-.62-.55-1.04-1.22-1.16-1.43-.12-.21-.01-.32.09-.42.09-.09.21-.24.31-.36.1-.12.14-.21.21-.35.07-.14.03-.26-.02-.36-.05-.1-.47-1.14-.64-1.56-.17-.41-.34-.35-.47-.36h-.4c-.14 0-.36.05-.55.26-.19.21-.72.71-.72 1.73 0 1.02.74 2 .85 2.14.1.14 1.46 2.24 3.54 3.14.49.21.88.33 1.18.43.5.16.95.14 1.31.08.4-.06 1.25-.51 1.43-1 .18-.5.18-.92.13-1.01-.05-.09-.19-.14-.4-.24Z"/></svg>
           WhatsApp
         </a>
-        <button class="btn btn--rose" id="open-booking" type="button">Book appointment</button>
+        <button class="hamburger" id="hamburger" type="button" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
       </div>
     </div>
   </header>
 
-  <section class="hero" id="hero">
+  <section class="hero" id="hero" data-reveal data-reveal-delay="0.0">
     <div class="hero-bg"></div>
     <div class="container">
-      <span class="kicker">Nairobi &middot; Westlands</span>
+      <span class="kicker">Nairobi &middot; Rongai</span>
       <h1>Hair that feels like you.</h1>
-      <p>Braids, colour, blow-outs, keratin treatments and bridal hair. Book online with your favourite stylist at Lustre Hair Atelier — transparent KSh pricing, no surprises.</p>
+      <p>Professional hair styling for braids, color, blow-outs, keratin, bridal hair and kids cuts. View my portfolio below and book your appointment via WhatsApp.</p>
       <div class="hero-actions">
-        <a href="#book" class="btn btn--rose">Book now</a>
-        <a href="#services" class="btn btn--ghost">View services</a>
+        <a href="https://wa.me/254700000000?text=Hi%20Lustre,%20I%27d%20like%20to%20book%20a%20hair%20appointment.%20Please%20share%20availability%20and%20pricing." class="btn btn--rose">Book via WhatsApp</a>
+        <a href="#gallery" class="btn btn--ghost">View my work</a>
       </div>
 
       <div class="hero-visual">
@@ -98,12 +106,12 @@
     </div>
   </section>
 
-  <section id="services" class="section">
+  <section id="services" class="section" data-reveal data-reveal-delay="0.1">
     <div class="container">
       <div class="section-header">
-        <span class="kicker">Our services</span>
-        <h2>Everything your hair needs</h2>
-        <p>From a quick blow-dry to a full bridal look. All prices in Kenyan Shillings (KSh).</p>
+        <span class="kicker">Services</span>
+        <h2>What I do</h2>
+        <p>Contact me on WhatsApp for current pricing and availability.</p>
       </div>
 
       <div class="services-grid" id="services-grid">
@@ -112,108 +120,116 @@
     </div>
   </section>
 
-  <section id="stylists" class="section">
+  <section id="gallery" class="section" style="background: var(--paper);" data-reveal data-reveal-delay="0.15">
     <div class="container">
       <div class="section-header">
-        <span class="kicker">Meet the team</span>
-        <h2>Your stylists</h2>
-        <p>Choose who you'd like to work with when you book.</p>
+        <span class="kicker">Portfolio</span>
+        <h2>My work</h2>
+        <p>Examples of hairstyles I've created. Tap an image to see it larger.</p>
       </div>
 
-      <div class="stylists-grid" id="stylists-grid">
+      <div class="gallery-filters" style="display:flex;gap:0.75rem;justify-content:center;flex-wrap:wrap;margin-bottom:2rem;">
+        <button class="filter-btn active" data-category="all" type="button">All</button>
+        <button class="filter-btn" data-category="braids" type="button">Braids</button>
+        <button class="filter-btn" data-category="color" type="button">Color</button>
+        <button class="filter-btn" data-category="cut" type="button">Cuts</button>
+        <button class="filter-btn" data-category="bridal" type="button">Bridal</button>
+        <button class="filter-btn" data-category="keratin" type="button">Keratin</button>
+        <button class="filter-btn" data-category="kids" type="button">Kids</button>
+      </div>
+
+      <div class="gallery-grid" id="gallery-grid">
         <!-- injected by script -->
       </div>
-    </div>
-  </section>
 
-  <section id="how-it-works" class="section" style="background: var(--paper);">
-    <div class="container">
-      <div class="section-header" style="margin-bottom: 2.5rem;">
-        <span class="kicker">Simple</span>
-        <h2>How it works</h2>
-      </div>
-      <div class="steps">
-        <div class="step">
-          <div class="step-num">1</div>
-          <h3>Pick a service</h3>
-          <p>Choose anything from a blow-dry to bridal hair.</p>
-        </div>
-        <div class="step">
-          <div class="step-num">2</div>
-          <h3>Choose your stylist</h3>
-          <p>Book with the stylist whose style you love.</p>
-        </div>
-        <div class="step">
-          <div class="step-num">3</div>
-          <h3>Choose your time</h3>
-          <p>Pick a free slot and confirm your details.</p>
-        </div>
+      <div style="text-align:center;margin-top:2rem;">
+        <a href="https://wa.me/254700000000?text=Hi%20Lustre,%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20to%20book%20an%20appointment." class="btn btn--rose">Book this look via WhatsApp</a>
       </div>
     </div>
   </section>
 
-  <section id="book" class="section">
+  <section id="contact" class="section" data-reveal data-reveal-delay="0.2">
     <div class="container">
       <div class="section-header">
-        <span class="kicker">Book online</span>
+        <span class="kicker">Get in touch</span>
         <h2>Book your appointment</h2>
-        <p>Choose your service, stylist and a time that works for you.</p>
+        <p>WhatsApp is the fastest way to reach me. Send me a message and we'll find a time that works.</p>
       </div>
-      <div class="booking">
-        <div class="booking-intro">
-          <h2>Ready to book?</h2>
-          <p>Select your service below to open the booking wizard, or message us on WhatsApp.</p>
+
+      <div class="contact-grid">
+        <div class="contact-card">
+          <div class="contact-icon">💬</div>
+          <h3>WhatsApp</h3>
+          <p>The quickest way to book. Send me your name, the service you want, and your preferred date.</p>
+          <a href="https://wa.me/254700000000?text=Hi%20Lustre,%20I%27d%20like%20to%20book%20a%20hair%20appointment.%20Please%20share%20availability%20and%20pricing." class="btn btn--rose" style="width:100%;">Message on WhatsApp</a>
         </div>
-        <div class="hero-actions" style="justify-content: center;">
-          <button class="btn btn--rose" id="open-booking-inline" type="button">Start booking</button>
+
+        <div class="contact-card">
+          <div class="contact-icon">📞</div>
+          <h3>Call</h3>
+          <p>Prefer to speak directly? Give me a call during opening hours.</p>
+          <a href="tel:+254700000000" class="btn btn--ghost" style="width:100%;">+254 700 000 000</a>
         </div>
+
+        <div class="contact-card">
+          <div class="contact-icon">📍</div>
+          <h3>Visit</h3>
+          <p>Rongai, Nairobi.</p>
+          <a href="https://www.google.com/maps/search/?api=1&query=Muthithi+Road+Rongai+Nairobi" class="btn btn--ghost" style="width:100%;" target="_blank">Get directions</a>
+        </div>
+      </div>
+
+      <div class="inquiry-form" style="margin-top:3rem;">
+        <h3 style="font-size:1.4rem;margin-bottom:1rem;">Or send me your details</h3>
+        <p style="color:var(--muted);margin-bottom:1.5rem;">I'll reply on WhatsApp to confirm your appointment.</p>
+        <form id="inquiry-form" style="display:grid;gap:1rem;max-width:420px;">
+          <div class="field">
+            <label>Your name</label>
+            <input type="text" id="inq-name" placeholder="Jane Wanjiru" required />
+          </div>
+          <div class="field">
+            <label>Phone number</label>
+            <input type="tel" id="inq-phone" placeholder="+254 7XX XXX XXX" required />
+          </div>
+          <div class="field">
+            <label>Service you want</label>
+            <select id="inq-service" required>
+              <option value="">Choose a service</option>
+              <option value="Haircut &amp; Style">Haircut &amp; Style</option>
+              <option value="Blow Dry">Blow Dry</option>
+              <option value="Color &amp; Highlights">Color &amp; Highlights</option>
+              <option value="Braids &amp; Protective Styles">Braids &amp; Protective Styles</option>
+              <option value="Keratin Treatment">Keratin Treatment</option>
+              <option value="Bridal Hair">Bridal Hair</option>
+              <option value="Kids Haircut">Kids Haircut</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Preferred date</label>
+            <input type="date" id="inq-date" required />
+          </div>
+          <div class="field">
+            <label>Anything else?</label>
+            <textarea id="inq-notes" rows="3" placeholder="Anything I should know?"></textarea>
+          </div>
+          <button type="submit" class="btn btn--rose" style="width:100%;">Send via WhatsApp</button>
+        </form>
       </div>
     </div>
   </section>
 
-  <section id="testimonials" class="section">
-    <div class="container">
-      <div class="section-header">
-        <span class="kicker">Client love</span>
-        <h2>What they say</h2>
-      </div>
-      <div class="testimonial-grid">
-        <div class="testimonial">
-          <q>My braids have lasted five weeks and still look fresh. Aisha is incredible — definitely booking again.</q>
-          <div class="by">Mercy K.<div><span>Box braids &middot; Nairobi</span></div></div>
-        </div>
-        <div class="testimonial">
-          <q>The best blow-out I've had in Nairobi. My hair stayed smooth for days. Lustre is now my salon.</q>
-          <div class="by">Njeri W.<div><span>Blow dry &middot; Westlands</span></div></div>
-        </div>
-        <div class="testimonial">
-          <q>Wanjiku did my bridal hair and it was absolutely perfect. So many compliments on my big day.</q>
-          <div class="by">Atieno O.<div><span>Bridal hair &middot; Nairobi</span></div></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <footer id="contact">
+  <footer id="footer">
     <div class="container">
       <div class="footer-grid">
         <div class="footer-col">
           <div class="footer-brand"><span>Lustre</span> Hair Atelier</div>
-          <p style="font-size:0.92rem;color:var(--paper);opacity:0.85;max-width:26ch;">Braids, colour, blow-outs, keratin and bridal hair in Westlands, Nairobi.</p>
-        </div>
-        <div class="footer-col">
-          <h4>Visit us</h4>
-          <ul>
-            <li>Muthithi Road, Westlands</li>
-            <li>Nairobi, Kenya</li>
-          </ul>
+          <p style="font-size:0.92rem;color:var(--paper);opacity:0.85;max-width:26ch;">Professional hair styling in Rongai, Nairobi. Braids, color, blow-outs, keratin, bridal hair and kids cuts.</p>
         </div>
         <div class="footer-col">
           <h4>Contact</h4>
           <ul>
-            <li><a href="tel:+254700000000">+254 700 000 000</a></li>
-            <li><a href="https://wa.me/254700000000">WhatsApp us</a></li>
-            <li><a href="mailto:hello@lustrehair.co.ke">hello@lustrehair.co.ke</a></li>
+            <li><a href="https://wa.me/254700000000">WhatsApp: +254 700 000 000</a></li>
+            <li><a href="tel:+254700000000">Call: +254 700 000 000</a></li>
           </ul>
         </div>
         <div class="footer-col">
@@ -224,121 +240,31 @@
             <li>Monday: Closed</li>
           </ul>
         </div>
+        <div class="footer-col">
+          <h4>Visit</h4>
+          <ul>
+            <li>Muthithi Road, Rongai</li>
+            <li>Nairobi, Kenya</li>
+          </ul>
+        </div>
       </div>
-      <div class="copyright">&copy; 2026 Lustre Hair Atelier. Built for beautiful hair.</div>
+      <div class="copyright">&copy; 2026 Lustre Hair Atelier. Built to get more calls.</div>
     </div>
   </footer>
 
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <button id="lightbox-close" class="lightbox-close" aria-label="Close">&times;</button>
+    <div id="lightbox-content" class="lightbox-content">
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+  </div>
+
+  <!-- WhatsApp float button -->
   <a href="https://wa.me/254700000000?text=Hi%20Lustre,%20I%27d%20like%20to%20book%20a%20hair%20appointment." class="whatsapp-float" aria-label="Chat on WhatsApp">
-    <button class="btn" type="button"><svg class="whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.2a8.8 8.8 0 0 0-7.56 13.3L3.2 20.8l4.45-1.17A8.8 8.8 0 1 0 12 3.2Zm0 15.9a7.1 7.1 0 0 1-3.63-1l-.26-.16-2.64.69.71-2.57-.17-.27A7.1 7.1 0 1 1 12 19.1Zm3.9-5.2c-.21-.1-1.25-.62-1.44-.69-.19-.07-.33-.1-.47.1-.14.21-.54.69-.66.83-.12.14-.24.16-.45.05-.21-.1-.88-.32-1.68-1.03-.62-.55-1.04-1.22-1.16-1.43-.12-.21-.01-.32.09-.42.09-.09.21-.24.31-.36.1-.12.14-.21.21-.35.07-.14.03-.26-.02-.36-.05-.1-.47-1.14-.64-1.56-.17-.41-.34-.35-.47-.36h-.4c-.14 0-.36.05-.55.26-.19.21-.72.71-.72 1.73 0 1.02.74 2 .85 2.14.1.14 1.46 2.24 3.54 3.14.49.21.88.33 1.18.43.5.16.95.14 1.31.08.4-.06 1.25-.51 1.43-1 .18-.5.18-.92.13-1.01-.05-.09-.19-.14-.4-.24Z"/></svg><span>Message us</span></button>
+    <button class="btn" type="button"><svg class="whatsapp-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3.2a8.8 8.8 0 0 0-7.56 13.3L3.2 20.8l4.45-1.17A8.8 8.8 0 1 0 12 3.2Zm0 15.9a7.1 7.1 0 0 1-3.63-1l-.26-.16-2.64.69.71-2.57-.17-.27A7.1 7.1 0 1 1 12 19.1Zm3.9-5.2c-.21-.1-1.25-.62-1.44-.69-.19-.07-.33-.1-.47.1-.14.21-.54.69-.66.83-.12.14-.24.16-.45.05-.21-.1-.88-.32-1.68-1.03-.62-.55-1.04-1.22-1.16-1.43-.12-.21-.01-.32.09-.42.09-.09.21-.24.31-.36.1-.12.14-.21.21-.35.07-.14.03-.26-.02-.36-.05-.1-.47-1.14-.64-1.56-.17-.41-.34-.35-.47-.36h-.4c-.14 0-.36.05-.55.26-.19.21-.72.71-.72 1.73 0 1.02.74 2 .85 2.14.1.14 1.46 2.24 3.54 3.14.49.21.88.33 1.18.43.5.16.95.14 1.31.08.4-.06 1.25-.51 1.43-1 .18-.5.18-.92.13-1.01-.05-.09-.19-.14-.4-.24Z"/></svg><span>WhatsApp</span></button>
   </a>
 
-  <!-- Booking wizard overlay -->
-  <div class="overlay" id="booking-overlay">
-    <div class="modal" id="booking-modal">
-      <div class="modal-header">
-        <h2>Book appointment</h2>
-        <button class="modal-close" id="close-booking" type="button" aria-label="Close booking">&times;</button>
-      </div>
-      <div class="wizard-body">
-        <div class="wizard-steps">
-          <span class="wizard-step active" data-step="1">Service</span>
-          <span class="wizard-step" data-step="2">Stylist</span>
-          <span class="wizard-step" data-step="3">Date &amp; time</span>
-          <span class="wizard-step" data-step="4">Your details</span>
-          <span class="wizard-step" data-step="5">Confirm</span>
-        </div>
-
-        <!-- Step 1: Service -->
-        <div class="wizard-panel" id="panel-1" data-step="1">
-          <h3>Choose a service</h3>
-          <p>What would you like done?</p>
-          <div class="choice-grid" id="service-choices">
-            <!-- injected -->
-          </div>
-        </div>
-
-        <!-- Step 2: Stylist -->
-        <div class="wizard-panel" id="panel-2" data-step="2">
-          <h3>Choose your stylist</h3>
-          <p>Who would you like to work with?</p>
-          <div class="choice-grid" id="stylist-choices" style="grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));">
-            <!-- injected -->
-          </div>
-        </div>
-
-        <!-- Step 3: Date & time -->
-        <div class="wizard-panel" id="panel-3" data-step="3">
-          <h3>Pick your date &amp; time</h3>
-          <p>Select an available slot for your chosen stylist.</p>
-          <div class="field-group">
-            <div class="field">
-              <label>Date</label>
-              <div class="calendar" id="calendar"></div>
-            </div>
-            <div class="field">
-              <label>Time</label>
-              <div class="times-grid" id="times-grid"></div>
-              <p class="slot-note" id="slot-note">Grey slots are already booked.</p>
-            </div>
-          </div>
-          <p class="slot-note" id="slot-note-empty" style="display:none;color:var(--muted);">No available slots for this date. Please pick another day.</p>
-        </div>
-
-        <!-- Step 4: Details -->
-        <div class="wizard-panel" id="panel-4" data-step="4">
-          <h3>Your details</h3>
-          <p>So we can confirm your appointment.</p>
-          <div class="field-group">
-            <div class="field">
-              <label>Full name</label>
-              <input type="text" id="input-name" placeholder="Jane Wanjiru" required />
-            </div>
-            <div class="field">
-              <label>Phone number</label>
-              <input type="tel" id="input-phone" placeholder="+254 7XX XXX XXX" required />
-            </div>
-            <div class="field">
-              <label>Email (optional)</label>
-              <input type="email" id="input-email" placeholder="jane@example.com" />
-            </div>
-            <div class="field">
-              <label>Notes (optional)</label>
-              <textarea id="input-notes" rows="3" placeholder="Anything we should know?"></textarea>
-            </div>
-          </div>
-        </div>
-
-        <!-- Step 5: Confirm -->
-        <div class="wizard-panel" id="panel-5" data-step="5">
-          <h3>Confirm your booking</h3>
-          <p>Please review before you confirm.</p>
-          <div class="confirm-card" id="confirm-summary">
-            <!-- injected -->
-          </div>
-        </div>
-
-        <div class="wizard-nav">
-          <button class="wizard-btn wizard-btn--secondary" id="btn-prev" type="button">Previous</button>
-          <button class="wizard-btn wizard-btn--primary" id="btn-next" type="button">Next</button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div id="success-overlay" style="display:none;position:fixed;inset:0;z-index:70;background:rgba(20,16,22,0.5);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:1rem;">
-    <div class="modal" style="max-width:460px;text-align:center;padding:0;">
-      <div class="wizard-body" style="padding:3rem 2.5rem;">
-        <div class="success-icon">✓</div>
-        <h3 style="font-size:1.7rem;margin-bottom:0.5rem;">Booked!</h3>
-        <p id="success-msg" style="color:var(--muted);max-width:36ch;margin:0 auto 1.75rem;">Your appointment is confirmed.</p>
-        <div class="confirm-card" id="success-summary" style="margin-bottom:1.5rem;"></div>
-        <button class="btn btn--rose" id="btn-success-wa" style="width:100%;margin-bottom:1rem;">Message on WhatsApp</button>
-        <button class="btn wizard-btn--secondary" id="btn-success-close" style="width:100%;">Done</button>
-      </div>
-    </div>
-  </div>
-
-  <script src="script.js"></script>
+  <script type="module" src="script.js"></script>
 </body>
 </html>

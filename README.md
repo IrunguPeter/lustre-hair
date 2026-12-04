@@ -1,67 +1,44 @@
-# Lustre Hair Atelier — Online booking system
+# Lustre Hair Atelier — WhatsApp-first booking site
 
-A beautiful, ready-to-use booking system for a hairdressing venture. Clients pick a service, choose a stylist, select an available date/time and confirm — with WhatsApp integration and an admin dashboard to manage appointments.
+A beautiful, single-page website for a hairdressing venture. Designed to get more calls — clients browse the portfolio and book via WhatsApp. No database, no backend, no emails. Just HTML, CSS, and Motion UI animations.
 
 ## Features
-- Public booking page with multi-step wizard (service → stylist → date & time → details → confirm)
-- Real-time availability: slots are blocked when a stylist is already booked
-- KSh pricing (Kenya-focused) with WhatsApp confirmation
-- Admin dashboard: list, confirm, complete, cancel and delete bookings
-- Works offline-first via `localStorage`; connects to Postgres via Vercel serverless API when deployed
-- Mobile-responsive, accessible, no build step
+- **Hero section** with call-to-action to WhatsApp
+- **Services** — each with a direct WhatsApp booking link
+- **Portfolio gallery** with image/video support, category filters, and a Motion-powered lightbox
+- **WhatsApp-first contact** — floating button, click-to-chat, and an inquiry form that opens WhatsApp with pre-filled details
+- **Rongai, Nairobi** location with click-to-call and Google Maps directions
+- **Motion UI animations** — scroll reveals, staggered entrances, micro-interactions
+- Fully responsive, mobile-friendly
 
 ## Tech stack
-- Static HTML + custom CSS (no framework), vanilla JavaScript
+- Static HTML + custom CSS (no framework)
+- [Motion](https://motion.dev) for animations (via CDN)
+- Vanilla JavaScript (ES modules)
 - Google Fonts: Playfair Display + Manrope
-- API: Netlify Functions (`netlify/functions/`) with `pg` (Postgres)
-- Deploy target: Netlify (+ Postgres)
 
-## Quick start (local preview)
+## Quick start
+Open `index.html` directly in your browser. No build step, no server needed.
 
-Open `index.html` directly in your browser — the booking wizard works immediately using browser `localStorage` (no server needed). Bookings persist in the browser until cleared.
+## Deploy
+It's a static site — deploy anywhere:
+- **Netlify**: drag-and-drop the folder, or connect this GitHub repo
+- **Vercel**: same
+- **GitHub Pages**: enable in repo settings
 
-To try the admin dashboard, open `admin/index.html` and enter the admin token (default: `lustre-admin-dev`).
-
-## Deploy to Netlify
-
-1. `cd lustre-hair`
-2. Copy `.env.local.example` to `.env.local` and set `DATABASE_URL`, `ADMIN_TOKEN`, `CSRF_TOKEN`.
-3. Create the database tables by running `api/schema.sql` against your Postgres database.
-4. Install Netlify CLI: `npm install -g netlify-cli`
-5. `netlify dev` to test locally, or connect your GitHub repo to Netlify and deploy.
-
-The API routes (all under `/api/bookings`):
-- `POST /api/bookings` — create a booking (public)
-- `GET /api/bookings?date=&stylistId=&status=` — list bookings (admin)
-- `GET /api/bookings?action=availability&date=&stylistId=&serviceId=` — free time slots (public)
-- `PATCH /api/bookings?id=` — update booking status (admin)
-- `DELETE /api/bookings?id=` — cancel a booking (admin)
-
-Set environment variables in your Netlify site dashboard (Site settings → Environment variables):
-- `DATABASE_URL` — your Postgres connection string
-- `ADMIN_TOKEN` — secret for the admin dashboard
-- `CSRF_TOKEN` — secret for state-changing admin requests
-- `RESEND_API_KEY` — your Resend API key (from https://resend.com/api-keys)
-- `FROM_EMAIL` — sender address (must be a verified domain in Resend)
-- `SALON_EMAIL` — where new-booking notifications go
-
-When a client books, they receive a styled confirmation email and the salon gets a notification email. If `RESEND_API_KEY` is not set, the booking still saves — emails are just skipped.
+## Customising for your friend
+Edit these in `index.html` / `script.js`:
+- Phone/WhatsApp number: `254700000000` (update `WHATSAPP_NUMBER` in `script.js` and all `wa.me` links)
+- Location: `Rongai, Nairobi` (update address, map link, footer)
+- Services & portfolio items: `services` and `galleryItems` arrays in `script.js`
+- Colours: `:root` variables in `styles/style.css`
 
 ## Project structure
 ```
-index.html             # Public booking page
-styles/style.css       # Shared design system + admin table styles
-script.js              # Booking wizard logic
+index.html             # Single-page site
+styles/style.css       # Design system + animations
+script.js              # Motion interactions, data, rendering
 assets/favicon.svg     # Salon favicon
-netlify.toml           # Netlify config + redirects
-netlify/functions/_db.js           # Postgres helper
-netlify/functions/_auth.js         # Simple admin token auth
-netlify/functions/bookings.js      # Booking + availability API (Netlify Function)
-api/schema.sql         # Database schema + seed data
-admin/index.html       # Admin dashboard
-admin/styles/admin.css
-admin/script.js
+README.md
+DESIGN.md
 ```
-
-## Customising for your friend
-Edit the `services` and `stylists` arrays in `script.js`, the phone/WhatsApp number (`254700000000`) across HTML files, and the salon address/hours in the footer and `schema.sql`. Colours live in `:root` in `styles/style.css`.
