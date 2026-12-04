@@ -1,0 +1,15 @@
+{
+  "name": "lustre-hair",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Lustre Hair Atelier — beautiful online booking system for a hairdressing venture (Nairobi, Kenya)",
+  "main": "index.html",
+  "scripts": {
+    "start": "netlify dev",
+    "deploy": "netlify deploy --prod"
+  },
+  "dependencies": {
+    "pg": "^8.23.1",
+    "resend": "^4.0.0"
+  }
+}
